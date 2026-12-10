@@ -158,7 +158,7 @@ void setup() {
   BP32.setup(&onConnectedGamepad, &onDisconnectedGamepad);
 
   // ⚠️ Leave disabled unless debugging pairing
-  // BP32.forgetBluetoothKeys();
+  //BP32.forgetBluetoothKeys();
 }
 
 // -------------------- LOOP --------------------
